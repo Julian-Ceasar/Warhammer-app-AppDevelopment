@@ -16,7 +16,7 @@ Hiermee kan ik de verschillende schermen en onderdelen van de applicatie opbouwe
 
 Battle Sector maakt gebruik van de standaardfunctionaliteiten van een Android-apparaat, 
 zoals het touchscreen om door de applicatie te navigeren en gegevens in te voeren. De applicatie maakt geen gebruik van speciale hardware zoals een camera, GPS, microfoon of sensoren.
-Hierdoor zijn er weinig specifieke hardwarevereisten.
+Hierdoor zijn er weinig specifieke hardwarevereisten zodat de app toegankelijk is voor iedereen.
 
 4. Het plan van aanpak is in een logische volgorde gerangschikt en realistisch
 
