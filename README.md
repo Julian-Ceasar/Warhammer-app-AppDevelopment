@@ -21,31 +21,31 @@ Hierdoor zijn er weinig specifieke hardwarevereisten zodat de app toegankelijk i
 4. Het plan van aanpak
 Inventarisatie:
 - Must Have
-  - List building 
-  - Factions to choose from
-  - List naming
+  - List building een simpele lijst maken met je selectie aan units
+  - Meerdere factions zodat je meerdere soorten lists kan maken 
+  - Je Lijst een naam kunnen geven zodat je hem makelijk kan terug vinden
   - objectives en victory points registreren;
-  - na de battle je resultaten opslaan;
-  - Start Screen
-  - Battle log that keeps score points
+  - Het eind resultaat van je spel kunnen bewaren
+  - Een start scherm 
+  - Battle log waar je je punten kan noteren
+  - Minimaal twee factions zodat je meer dan 1 soort lijst kan maken
     
 - Could Have
-  - If there is a update for the points of units send a message
-  - Pictures for units
-  - Pictures for Factions
-  - More factions
-  - More unit types
+  - Als er een punten update is een melding sturen
+  - Fotos voor de Units die je kan selecteren
+  - Fotos voor de Factions die je kan kiezen
+  - Meerdere Factions zodat er meer variatie is
+  - Meer soorten van units
     
 - Should have
-  - Multiple Unit types
-  - Exit button
-  - Back button to switch between list builder and battle log
-  - Limits on the amount of a specific unit
+  - Exit knop zodat je de app op andere manieren kan sluiten
+  - Terug knop zodat je terug kan gaan naar het scherm waar je kiest tussen Battle log of army list builder
+  - Limieten op de hoeveelheid die je kan hebben van een soort unit
     
 - Wont have
-  - A way to show your pictures to other users of apps
-  - Command point counter
-  - Timer for how long a game lasted
+  - Een manier om fotos te laten zien aan andere gebruikers van de app
+  - Een Command point teller
+  - Een Timer voor heo lang een game heeft geduurd
 
 
 
