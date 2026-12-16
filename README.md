@@ -18,7 +18,52 @@ Battle Sector maakt gebruik van de standaardfunctionaliteiten van een Android-ap
 zoals het touchscreen om door de applicatie te navigeren en gegevens in te voeren. De applicatie maakt geen gebruik van speciale hardware zoals een camera, GPS, microfoon of sensoren.
 Hierdoor zijn er weinig specifieke hardwarevereisten zodat de app toegankelijk is voor iedereen.
 
-4. Het plan van aanpak is in een logische volgorde gerangschikt en realistisch
+4. Het plan van aanpak
+Inventarisatie:
+- Must Have
+  - List building 
+  - Factions to choose from
+  - List naming
+  - objectives en victory points registreren;
+  - na de battle je resultaten opslaan;
+  - Start Screen
+  - Battle log that keeps score points
+    
+- Could Have
+  - If there is a update for the points of units send a message
+  - Pictures for units
+  - Pictures for Factions
+  - More factions
+  - More unit types
+    
+- Should have
+  - Multiple Unit types
+  - Exit button
+  - Back button to switch between list builder and battle log
+  - Limits on the amount of a specific unit
+    
+- Wont have
+  - A way to show your pictures to other users of apps
+  - Command point counter
+  - Timer for how long a game lasted
+
+
+
+Week Planning:
+- Week1,
+  - Onderzoek doen naar andere apps
+  - Alle external files enz instaleren zodat android studio werkt
+  - Een project aanmaken in android studio
+  - Wireframe maken
+- Week2-3,
+  - Een basic layout hebben voor de startscreen en een button waarmee ik de rest van de app acces
+  - Een basic database maken die informatie kan opslaan zoals:
+  - Army - id - name - faction
+  - Unit - id - armyId - name - points
+  - Battle - id - date - armyId - opponent - result - victoryPoints
+- Week4,
+  - Battle Log - name - faction - points
+  - Melding sturen/ trillen als er een verandering is in punten
 
 Tijdens de ontwikkeling heb ik de werkzaamheden in verschillende stappen verdeeld:
 - Voorbereiding: bepalen wat de applicatie moet kunnen en welke functies nodig zijn.
